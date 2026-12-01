@@ -33,7 +33,7 @@ import {
 // HYPEREVM Largest ID: 21002
 // APTOS Largest ID: 22000
 // SUI Largest ID: 23000
-// ROBINHOOD ID: 24005
+// ROBINHOOD ID: 24007
 // LAYER ONE X ID: 25000
 
 const bills: BillsConfig[] = [
@@ -110,33 +110,60 @@ const bills: BillsConfig[] = [
   //
   // ROBINHOOD
   //
-  // {
-  //   index: 24006,
-  //   version: '2.1.0',
-  //   chainId: ChainId.ROBINHOOD,
-  //   contractAddress: {
-  //     [ChainId.ROBINHOOD]: '0x44c87A2B000f6F5D307d008Fd7185c51B619b2De',
-  //   },
-  //   billType: 'reserve',
-  //   billVersion: BillVersion.V4,
-  //   lpToken: tokens.usdg,
-  //   earnToken: tokens.mow,
-  //   billNnftAddress: {
-  //     [ChainId.ROBINHOOD]: '0xE11aDE39E40440AF0f66cBd07Db910EFD2A4573E',
-  //   },
-  //   projectLink: 'https://www.stonk.press',
-  //   twitter: 'https://x.com/StonkPress',
-  //   initTime: { [ChainId.ROBINHOOD]: 1795627541 },
-  //   soldOut: false,
-  //   hide: false,
-  //   billArt: {
-  //     collection: BillArtCollection.ApeBond_Collection1,
-  //   },
-  //   tags: ['DeFi'],
-  //   shortDescription: `TEST BOND DONT MERGE`,
-  //   fullDescription: `TEST BOND DONT MERGE`,
-  //   vestingCliff: 2592000, // 30 days cliff
-  // },
+  {
+    index: 24007,
+    version: '2.1.0',
+    chainId: ChainId.ROBINHOOD,
+    contractAddress: {
+      [ChainId.ROBINHOOD]: '0x026556Ba58F2E40ff49De06e02F4F80a4fd81981',
+    },
+    billType: 'reserve',
+    billVersion: BillVersion.V4,
+    lpToken: tokens.usdg,
+    earnToken: tokens.mow,
+    billNnftAddress: {
+      [ChainId.ROBINHOOD]: '0xE11aDE39E40440AF0f66cBd07Db910EFD2A4573E',
+    },
+    projectLink: 'https://mowcat.xyz/',
+    twitter: 'https://x.com/mowcatmeme',
+    initTime: { [ChainId.ROBINHOOD]: 1796165811 },
+    soldOut: false,
+    hide: false,
+    billArt: {
+      collection: BillArtCollection.ApeBond_Collection1,
+    },
+    tags: ['Meme'],
+    shortDescription: `MowCat (MOW) is a community-driven, cat-themed meme token built on Robinhood Chain, an Ethereum Layer 2 network. Inspired by crypto trading culture, internet humor, and its mischievous cat mascot, MowCat brings together meme enthusiasts through entertainment, community engagement, and onchain participation.`,
+    fullDescription: `MowCat (MOW) is an independent meme project embracing the lighter side of crypto culture within the growing Robinhood Chain ecosystem. Built around a rebellious cat mascot, the project prioritizes community-created content, humorous storytelling, and interactive experiences, including browser-based mini-games such as Feed the Mow and Drop the Ball. With a fixed total supply of 1 billion MOW tokens and a 0% buy and sell tax, the project follows a straightforward token model without venture capital funding or a traditional roadmap. Rather than focusing on complex financial products, MowCat builds its identity around shared meme culture, entertainment, and community participation.`,
+    vestingCliff: 3024000, // 35 days cliff
+  },
+  {
+    index: 24006,
+    version: '2.1.0',
+    chainId: ChainId.ROBINHOOD,
+    contractAddress: {
+      [ChainId.ROBINHOOD]: '0x08E74eaabA777787A01e49dE7CdFd2845c6d463e',
+    },
+    billType: 'reserve',
+    billVersion: BillVersion.V4,
+    lpToken: tokens.usdg,
+    earnToken: tokens.mow,
+    billNnftAddress: {
+      [ChainId.ROBINHOOD]: '0xE11aDE39E40440AF0f66cBd07Db910EFD2A4573E',
+    },
+    projectLink: 'https://mowcat.xyz/',
+    twitter: 'https://x.com/mowcatmeme',
+    initTime: { [ChainId.ROBINHOOD]: 1796165811 },
+    soldOut: false,
+    hide: false,
+    billArt: {
+      collection: BillArtCollection.ApeBond_Collection1,
+    },
+    tags: ['Meme'],
+    shortDescription: `MowCat (MOW) is a community-driven, cat-themed meme token built on Robinhood Chain, an Ethereum Layer 2 network. Inspired by crypto trading culture, internet humor, and its mischievous cat mascot, MowCat brings together meme enthusiasts through entertainment, community engagement, and onchain participation.`,
+    fullDescription: `MowCat (MOW) is an independent meme project embracing the lighter side of crypto culture within the growing Robinhood Chain ecosystem. Built around a rebellious cat mascot, the project prioritizes community-created content, humorous storytelling, and interactive experiences, including browser-based mini-games such as Feed the Mow and Drop the Ball. With a fixed total supply of 1 billion MOW tokens and a 0% buy and sell tax, the project follows a straightforward token model without venture capital funding or a traditional roadmap. Rather than focusing on complex financial products, MowCat builds its identity around shared meme culture, entertainment, and community participation.`,
+    vestingCliff: 2592000, // 30 days cliff
+  },
   {
     index: 24005,
     version: '2.1.0',
