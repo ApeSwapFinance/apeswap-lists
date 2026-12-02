@@ -1914,10 +1914,10 @@
       "59144": "Metavault"
     }
   },
-  "verem": {
-    "symbol": "VEREM",
+  "oabond": {
+    "symbol": "oABOND",
     "address": {
-      "56": "0x862829e8dCf0Fd939D61d1b0D4a3aaf983ee4F73"
+      "56": "0xBdB4cb0aC14eE8D4f6063E5E74054499FbD78dA8"
     },
     "decimals": {
       "56": 18
@@ -1927,10 +1927,10 @@
       "56": "External"
     }
   },
-  "oabond": {
-    "symbol": "oABOND",
+  "verem": {
+    "symbol": "VEREM",
     "address": {
-      "56": "0xBdB4cb0aC14eE8D4f6063E5E74054499FbD78dA8"
+      "56": "0x862829e8dCf0Fd939D61d1b0D4a3aaf983ee4F73"
     },
     "decimals": {
       "56": 18
