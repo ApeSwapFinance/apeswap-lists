@@ -20,62 +20,6 @@ const tokens: Record<string, Token> = {
     },
     active: true,
   },
-  tusdc: {
-    symbol: 'tUSDC',
-    address: {
-      [ChainId.SEPOLIA]: '0x9E0F2263c0Cb67Ee08B8c8A42be8770870b05215',
-    },
-    decimals: {
-      [ChainId.SEPOLIA]: 6,
-    },
-    liquidityDex: {
-      [ChainId.SEPOLIA]: LiquidityDex.External,
-    },
-    active: true,
-  },
-  asset: {
-    symbol: 'ASSET',
-    address: {
-      [ChainId.MAINNET]: '0x99E980265Bf36516C442be982df1772a6cCb3233',
-      [ChainId.SEPOLIA]: '0x9E0F2263c0Cb67Ee08B8c8A42be8770870b05215',
-    },
-    decimals: {
-      [ChainId.MAINNET]: 18,
-      [ChainId.SEPOLIA]: 6,
-    },
-    liquidityDex: {
-      [ChainId.MAINNET]: LiquidityDex.External,
-      [ChainId.SEPOLIA]: LiquidityDex.External,
-    },
-    active: true,
-  },
-  tReal: {
-    //TODO: remove this test token
-    symbol: 'tREAL',
-    address: {
-      [ChainId.SEPOLIA]: '0x8e65d19BE4bA1CC61005B4c70f21cd179512e33f',
-    },
-    decimals: {
-      [ChainId.SEPOLIA]: 18,
-    },
-    liquidityDex: {
-      [ChainId.SEPOLIA]: LiquidityDex.External,
-    },
-    active: true,
-  },
-  payout: {
-    symbol: 'payout',
-    address: {
-      [ChainId.L1X]: '0xaB0E60e41E1098337Fce6403F6b45f433b5052F8',
-    },
-    decimals: {
-      [ChainId.L1X]: 18,
-    },
-    liquidityDex: {
-      [ChainId.L1X]: LiquidityDex.External,
-    },
-    active: true,
-  },
   xusd: {
     symbol: 'XUSD',
     address: {
@@ -211,34 +155,6 @@ const tokens: Record<string, Token> = {
     active: true,
     lpToken: true,
   },
-  mvs: {
-    // TODO: remove this test token
-    symbol: 'MVS',
-    address: {
-      [ChainId.MAINNET]: '0x73C1a9D1A44145341b3726d584BBFeCbBa2Fa549',
-    },
-    decimals: {
-      [ChainId.MAINNET]: 18,
-    },
-    liquidityDex: {
-      [ChainId.MAINNET]: LiquidityDex.External,
-    },
-    active: true,
-  },
-  mva: {
-    // TODO: remove this test token
-    symbol: 'MVA',
-    address: {
-      [ChainId.MAINNET]: '0x121e8D9984E4A78e4cF1dac9f5cDEb626086D3ac',
-    },
-    decimals: {
-      [ChainId.MAINNET]: 18,
-    },
-    liquidityDex: {
-      [ChainId.MAINNET]: LiquidityDex.External,
-    },
-    active: true,
-  },
   sui: {
     symbol: 'SUI',
     address: {
@@ -249,19 +165,6 @@ const tokens: Record<string, Token> = {
     },
     liquidityDex: {
       [ChainId.SUI]: LiquidityDex.External,
-    },
-    active: true,
-  },
-  tape: {
-    symbol: 'tAPE',
-    address: {
-      [ChainId.APTOS]: '0xff27a471b7d44e2a8eae1b8693190d4322f4e28cd9a4dd9d8fff7ed74a47556e', //TODO: remove this dummy token after testing is over
-    },
-    decimals: {
-      [ChainId.APTOS]: 8,
-    },
-    liquidityDex: {
-      [ChainId.APTOS]: LiquidityDex.External,
     },
     active: true,
   },
