@@ -28,6 +28,32 @@
       "1066": "https://www.qd.finance/swap"
     }
   },
+  "usdg": {
+    "symbol": "USDG",
+    "address": {
+      "4663": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168"
+    },
+    "decimals": {
+      "4663": 6
+    },
+    "active": true,
+    "liquidityDex": {
+      "4663": "External"
+    }
+  },
+  "mow": {
+    "symbol": "MOW",
+    "address": {
+      "4663": "0x0B7C6c138dc75622f4200d157B13FB93e6BD94FA"
+    },
+    "decimals": {
+      "4663": 18
+    },
+    "active": true,
+    "liquidityDex": {
+      "4663": "External"
+    }
+  },
   "paper": {
     "symbol": "PAPER",
     "address": {
@@ -1901,10 +1927,10 @@
       "59144": "Metavault"
     }
   },
-  "wbai": {
-    "symbol": "WBAI",
+  "verem": {
+    "symbol": "VEREM",
     "address": {
-      "56": "0x635d44F246156ed1080CB470877256c847673f19"
+      "56": "0x862829e8dCf0Fd939D61d1b0D4a3aaf983ee4F73"
     },
     "decimals": {
       "56": 18
@@ -1918,6 +1944,32 @@
     "symbol": "oABOND",
     "address": {
       "56": "0xBdB4cb0aC14eE8D4f6063E5E74054499FbD78dA8"
+    },
+    "decimals": {
+      "56": 18
+    },
+    "active": true,
+    "liquidityDex": {
+      "56": "External"
+    }
+  },
+  "ibvm": {
+    "symbol": "IBVM",
+    "address": {
+      "56": "0x29eb98371102883F554dA7C9396d01d176401538"
+    },
+    "decimals": {
+      "56": 18
+    },
+    "active": true,
+    "liquidityDex": {
+      "56": "External"
+    }
+  },
+  "wbai": {
+    "symbol": "WBAI",
+    "address": {
+      "56": "0x635d44F246156ed1080CB470877256c847673f19"
     },
     "decimals": {
       "56": 18
@@ -6321,16 +6373,6 @@
     },
     "decimals": {
       "56": 18
-    },
-    "active": true
-  },
-  "usdg": {
-    "symbol": "USDG",
-    "address": {
-      "4663": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168"
-    },
-    "decimals": {
-      "4663": 6
     },
     "active": true
   },

@@ -184,6 +184,19 @@ const tokens: Record<string, Token> = {
     },
     active: true,
   },
+  mow: {
+    symbol: 'MOW',
+    address: {
+      [ChainId.ROBINHOOD]: '0x0B7C6c138dc75622f4200d157B13FB93e6BD94FA',
+    },
+    decimals: {
+      [ChainId.ROBINHOOD]: 18,
+    },
+    liquidityDex: {
+      [ChainId.ROBINHOOD]: LiquidityDex.External,
+    },
+    active: true,
+  },
   plateSpy: {
     symbol: 'PLATE-SPY',
     address: {
@@ -477,6 +490,19 @@ const tokens: Record<string, Token> = {
     symbol: 'AST',
     address: {
       [ChainId.BSC]: '0xb98B2f39c82d2bE83dc12087ad71AB85376285e8',
+    },
+    decimals: {
+      [ChainId.BSC]: 18,
+    },
+    liquidityDex: {
+      [ChainId.BSC]: LiquidityDex.External,
+    },
+    active: true,
+  },
+  ibvm: {
+    symbol: 'IBVM',
+    address: {
+      [ChainId.BSC]: '0x29eb98371102883F554dA7C9396d01d176401538',
     },
     decimals: {
       [ChainId.BSC]: 18,
@@ -902,6 +928,19 @@ const tokens: Record<string, Token> = {
     symbol: 'MRLN',
     address: {
       [ChainId.BSC]: '0x79be2b20389a869476d183b1f42b9950eaf457d8',
+    },
+    decimals: {
+      [ChainId.BSC]: 18,
+    },
+    liquidityDex: {
+      [ChainId.BSC]: LiquidityDex.External,
+    },
+    active: true,
+  },
+  verem: {
+    symbol: 'VEREM',
+    address: {
+      [ChainId.BSC]: '0x862829e8dCf0Fd939D61d1b0D4a3aaf983ee4F73',
     },
     decimals: {
       [ChainId.BSC]: 18,

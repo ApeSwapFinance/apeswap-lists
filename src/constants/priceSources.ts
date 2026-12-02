@@ -269,6 +269,14 @@ const priceSources: Partial<Record<ChainId, Record<string, PriceSourceConfigs>>>
       id: 'camino-network',
       tokenAddress: '0x3766D84e043d4672e788f0AeB17511Ac7A84a5Eb',
     },
+    '0x29eb98371102883F554dA7C9396d01d176401538': {
+      name: 'IBVM Token',
+      symbol: 'IBVM',
+      decimals: 18,
+      source: PriceSource.Mexc,
+      id: 'IBVMUSDT',
+      tokenAddress: '0x29eb98371102883F554dA7C9396d01d176401538',
+    },
     '0xe50c9dae2b8cfe5224c1a4096a0959f8ca975df2': {
       name: 'Custodiy',
       symbol: 'CTY',
@@ -285,6 +293,14 @@ const priceSources: Partial<Record<ChainId, Record<string, PriceSourceConfigs>>>
       type: 'token',
       originalTokenAddress: '0xBdB4cb0aC14eE8D4f6063E5E74054499FbD78dA8', // oABOND
       tokenAddress: '0x34294AfABCbaFfc616ac6614F6d2e17260b78BEd', // ABOND
+    },
+    '0x862829e8dCf0Fd939D61d1b0D4a3aaf983ee4F73': {
+      name: 'Verified Emeralds',
+      symbol: 'VEREM',
+      decimals: 18,
+      source: PriceSource.Mexc,
+      id: 'VEREMUSDT',
+      tokenAddress: '0x862829e8dCf0Fd939D61d1b0D4a3aaf983ee4F73',
     },
   },
   [ChainId.MATIC]: {
@@ -1427,6 +1443,14 @@ const priceSources: Partial<Record<ChainId, Record<string, PriceSourceConfigs>>>
       source: PriceSource.Dexscreener,
       type: 'token',
       tokenAddress: '0x008DD62dD934f3FFdC0986ba5316c78aE51Cb1c9',
+    },
+    '0x0B7C6c138dc75622f4200d157B13FB93e6BD94FA': {
+      name: 'MowCat',
+      symbol: 'MOW',
+      decimals: 18,
+      source: PriceSource.Dexscreener,
+      type: 'token',
+      tokenAddress: '0x0B7C6c138dc75622f4200d157B13FB93e6BD94FA',
     },
     '0x6178406c433C70B006e2f81a79A5D98BF5b0af85': {
       name: 'PAPER-SPY',
