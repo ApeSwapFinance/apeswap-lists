@@ -172,8 +172,7 @@
     "tags": ["Meme"],
     "shortDescription": "MowCat (MOW) is a community-driven, cat-themed meme token built on Robinhood Chain, an Ethereum Layer 2 network. Inspired by crypto trading culture, internet humor, and its mischievous cat mascot, MowCat brings together meme enthusiasts through entertainment, community engagement, and onchain participation.",
     "fullDescription": "MowCat (MOW) is an independent meme project embracing the lighter side of crypto culture within the growing Robinhood Chain ecosystem. Built around a rebellious cat mascot, the project prioritizes community-created content, humorous storytelling, and interactive experiences, including browser-based mini-games such as Feed the Mow and Drop the Ball. With a fixed total supply of 1 billion MOW tokens and a 0% buy and sell tax, the project follows a straightforward token model without venture capital funding or a traditional roadmap. Rather than focusing on complex financial products, MowCat builds its identity around shared meme culture, entertainment, and community participation.",
-    "vestingCliff": 3024000,
-    "marketingCampaign": "Christmas2025"
+    "vestingCliff": 3024000
   },
   {
     "index": 24006,
