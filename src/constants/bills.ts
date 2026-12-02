@@ -50,47 +50,47 @@ const bills: BillsConfig[] = [
   // SEPOLIA testnet
   //
 
-  {
-    index: 26001,
-    version: '2.3.0',
-    chainId: ChainId.SEPOLIA,
-    contractAddress: {
-      [ChainId.SEPOLIA]: '0x4B2f60D698d152ba1f5Aaf02acF42da8823B2eac',
-    },
-    billType: 'lpStaking',
-    billVersion: BillVersion.V2,
-    lpToken: tokens.tusdc,
-    earnToken: tokens.tusdc, // this should be just a placeholder
-    billNnftAddress: {},
-    projectLink: 'https://www.whitebridge.network',
-    twitter: 'https://x.com/aiwhitebridge',
-    initTime: { [ChainId.SEPOLIA]: 1791806857 },
-    soldOut: false,
-    hide: false,
-    billArt: {
-      collection: BillArtCollection.ApeBond_Collection1,
-    },
-    tags: ['LP-STAKING'],
-    shortDescription:
-      'Real Finance is an EVM-compatible Layer 1 ecosystem built to bring real-world financial assets on-chain. It combines tokenization infrastructure with a network of banking, custody, and compliance partners to support financial products throughout their lifecycle. ',
-    fullDescription:
-      'Real Finance is an institutional on-chain capital markets ecosystem built around an EVM-compatible Layer 1 for tokenized real-world assets. Its infrastructure supports the issuance, management, distribution, and settlement of financial products, while independent counterparties handle regulated services such as banking and custody. Through its Builders Program, Real also supports issuers and teams developing new protocols and products on the network.',
-    warningCard:
-      'Your purchase is staked as an $ASSET/USDC LP, which earns a 10% Bonus Reward in $ASSET, unlocked after 3 months. Unstaking before the cliff forfeits the Bonus Reward and any unclaimed $ASSET rewards.',
-    lpStakingConfig: {
-      lpToken0: tokens.tReal,
-      lpToken1: tokens.tusdc,
-      // zap data
-      lpType: 'univ3',
-      positionManager: '0x1238536071E1c677A632429e3655c799b22cDA52',
-      pool: '0xc0b066A42D1D58Fe675447895A14b5fB1f619E60',
-      adapter: '0xD068cF148B22bB209999B52ddC5e5d80c0b61397',
-      campaignId: '0xafbf246b355e4c751c9c4663c41070c2ac062e3c7806a4dc45bacfbe34962731',
-      // rewards
-      poolRewardToken: tokens.asset,
-      bonusRewardToken: tokens.tReal,
-    },
-  },
+  // {
+  //   index: 26001,
+  //   version: '2.3.0',
+  //   chainId: ChainId.SEPOLIA,
+  //   contractAddress: {
+  //     [ChainId.SEPOLIA]: '0x4B2f60D698d152ba1f5Aaf02acF42da8823B2eac',
+  //   },
+  //   billType: 'lpStaking',
+  //   billVersion: BillVersion.V2,
+  //   lpToken: tokens.tusdc,
+  //   earnToken: tokens.tusdc, // this should be just a placeholder
+  //   billNnftAddress: {},
+  //   projectLink: 'https://www.whitebridge.network',
+  //   twitter: 'https://x.com/aiwhitebridge',
+  //   initTime: { [ChainId.SEPOLIA]: 1791806857 },
+  //   soldOut: false,
+  //   hide: false,
+  //   billArt: {
+  //     collection: BillArtCollection.ApeBond_Collection1,
+  //   },
+  //   tags: ['LP-STAKING'],
+  //   shortDescription:
+  //     'Real Finance is an EVM-compatible Layer 1 ecosystem built to bring real-world financial assets on-chain. It combines tokenization infrastructure with a network of banking, custody, and compliance partners to support financial products throughout their lifecycle. ',
+  //   fullDescription:
+  //     'Real Finance is an institutional on-chain capital markets ecosystem built around an EVM-compatible Layer 1 for tokenized real-world assets. Its infrastructure supports the issuance, management, distribution, and settlement of financial products, while independent counterparties handle regulated services such as banking and custody. Through its Builders Program, Real also supports issuers and teams developing new protocols and products on the network.',
+  //   warningCard:
+  //     'Your purchase is staked as an $ASSET/USDC LP, which earns a 10% Bonus Reward in $ASSET, unlocked after 3 months. Unstaking before the cliff forfeits the Bonus Reward and any unclaimed $ASSET rewards.',
+  //   lpStakingConfig: {
+  //     lpToken0: tokens.tReal,
+  //     lpToken1: tokens.tusdc,
+  //     // zap data
+  //     lpType: 'univ3',
+  //     positionManager: '0x1238536071E1c677A632429e3655c799b22cDA52',
+  //     pool: '0xc0b066A42D1D58Fe675447895A14b5fB1f619E60',
+  //     adapter: '0xD068cF148B22bB209999B52ddC5e5d80c0b61397',
+  //     campaignId: '0xafbf246b355e4c751c9c4663c41070c2ac062e3c7806a4dc45bacfbe34962731',
+  //     // rewards
+  //     poolRewardToken: tokens.asset,
+  //     bonusRewardToken: tokens.tReal,
+  //   },
+  // },
 
   //
   // LAYER ONE X
