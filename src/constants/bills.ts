@@ -21918,40 +21918,7 @@ With the lending products set to go live in February, the project is poised to a
       'Saito is a Layer 1 blockchain protocol built to rethink how blockchain infrastructure is funded and maintained. Rather than relying on miners or stakers, the network rewards the participants who provide actual network services through its Routing Work mechanism, creating stronger incentives for reliable connectivity and scalable infrastructure. The protocol also introduces Automatic Transaction Rebroadcasting (ATR), a dynamic system that manages blockchain data growth through market-based pricing. Combined with the ability to run blockchain applications directly in the browser using the chain as a decentralized public key infrastructure (PKI), Saito enables secure peer-to-peer connections and allows Web3 applications to operate without centralized servers. ',
     clickUpId: '86afx6ex8',
     cgId: 'saito',
-    postClaimFlow: {
-      text: 'Get an extra 7% bonus by migrating your $SAITO to Saito Mainnet!',
-      ctaUrl: 'https://saito.io/migration/apebond',
-      imgUrl: '',
-    },
   },
-  // {
-  //   index: 3074,
-  //   version: '2.1.1',
-  //   chainId: ChainId.MAINNET,
-  //   contractAddress: {
-  //     [ChainId.MAINNET]: '0x4fb8A1301B96EfF9126a5c9A026299822283C1c8',
-  //   },
-  //   billType: 'reserve',
-  //   billVersion: BillVersion.V4,
-  //   lpToken: tokens.usdc,
-  //   earnToken: tokens.axyc,
-  //   billNnftAddress: {
-  //     [ChainId.MAINNET]: '0x499b654b0a7f9979cc315190c09ca2633809b8df',
-  //   },
-  //   projectLink: 'https://axyc.ai/',
-  //   twitter: 'https://x.com/AxyCoin_AXYC', //Account suspended
-  //   initTime: { [ChainId.MAINNET]: 1773674992 },
-  //   soldOut: false,
-  //   hide: false,
-  //   billArt: {
-  //     collection: BillArtCollection.ETH_Collection1,
-  //   },
-  //   tags: ['AI'],
-  //   shortDescription: 'Short description for AXYC here',
-  //   fullDescription: 'Long description for AXYC here',
-  //   clickUpId: '86afx6ex8',
-  //   cgId: '86ag58618',
-  // },
   {
     index: 3075,
     version: '2.1.1',
@@ -22013,11 +21980,6 @@ With the lending products set to go live in February, the project is poised to a
       'Saito is a Layer 1 blockchain protocol built to rethink how blockchain infrastructure is funded and maintained. Rather than relying on miners or stakers, the network rewards the participants who provide actual network services through its Routing Work mechanism, creating stronger incentives for reliable connectivity and scalable infrastructure. The protocol also introduces Automatic Transaction Rebroadcasting (ATR), a dynamic system that manages blockchain data growth through market-based pricing. Combined with the ability to run blockchain applications directly in the browser using the chain as a decentralized public key infrastructure (PKI), Saito enables secure peer-to-peer connections and allows Web3 applications to operate without centralized servers. ',
     clickUpId: '86afx6ex8',
     cgId: 'saito',
-    postClaimFlow: {
-      text: 'Get an extra 7% bonus by migrating your $SAITO to Saito Mainnet!',
-      ctaUrl: 'https://saito.io/migration/apebond',
-      imgUrl: '',
-    },
   },
   {
     index: 3077,
@@ -22144,11 +22106,6 @@ With the lending products set to go live in February, the project is poised to a
       'Saito is a Layer 1 blockchain protocol built to rethink how blockchain infrastructure is funded and maintained. Rather than relying on miners or stakers, the network rewards the participants who provide actual network services through its Routing Work mechanism, creating stronger incentives for reliable connectivity and scalable infrastructure. The protocol also introduces Automatic Transaction Rebroadcasting (ATR), a dynamic system that manages blockchain data growth through market-based pricing. Combined with the ability to run blockchain applications directly in the browser using the chain as a decentralized public key infrastructure (PKI), Saito enables secure peer-to-peer connections and allows Web3 applications to operate without centralized servers. ',
     clickUpId: '86ahd655m',
     cgId: 'saito',
-    postClaimFlow: {
-      text: 'Get an extra 7% bonus by migrating your $SAITO to Saito Mainnet!',
-      ctaUrl: 'https://saito.io/migration/apebond',
-      imgUrl: '',
-    },
   },
   {
     index: 3081,
@@ -22275,11 +22232,11 @@ With the lending products set to go live in February, the project is poised to a
       'Saito is a Layer 1 blockchain protocol built to rethink how blockchain infrastructure is funded and maintained. Rather than relying on miners or stakers, the network rewards the participants who provide actual network services through its Routing Work mechanism, creating stronger incentives for reliable connectivity and scalable infrastructure. The protocol also introduces Automatic Transaction Rebroadcasting (ATR), a dynamic system that manages blockchain data growth through market-based pricing. Combined with the ability to run blockchain applications directly in the browser using the chain as a decentralized public key infrastructure (PKI), Saito enables secure peer-to-peer connections and allows Web3 applications to operate without centralized servers. ',
     clickUpId: '86akc672n',
     cgId: 'saito',
-    postClaimFlow: {
-      text: 'Get an extra 5% bonus by migrating your $SAITO to Saito Mainnet!',
-      ctaUrl: 'https://saito.io/migration/',
-      imgUrl: '',
-    },
+    // postClaimFlow: {
+    //   text: 'Get an extra 5% bonus by migrating your $SAITO to Saito Mainnet!',
+    //   ctaUrl: 'https://saito.io/migration/',
+    //   imgUrl: '',
+    // },
   },
   {
     index: 3085,
@@ -22343,10 +22300,6 @@ With the lending products set to go live in February, the project is poised to a
       'Saito is a Layer 1 blockchain protocol built to rethink how blockchain infrastructure is funded and maintained. Rather than relying on miners or stakers, the network rewards the participants who provide actual network services through its Routing Work mechanism, creating stronger incentives for reliable connectivity and scalable infrastructure. The protocol also introduces Automatic Transaction Rebroadcasting (ATR), a dynamic system that manages blockchain data growth through market-based pricing. Combined with the ability to run blockchain applications directly in the browser using the chain as a decentralized public key infrastructure (PKI), Saito enables secure peer-to-peer connections and allows Web3 applications to operate without centralized servers. ',
     clickUpId: '86akc672n',
     cgId: 'saito',
-    postClaimFlow: {
-      text: 'Get an extra 5% bonus by migrating your $SAITO to Saito Mainnet!',
-      ctaUrl: 'https://saito.io/migration/',
-    },
   },
 ]
 
