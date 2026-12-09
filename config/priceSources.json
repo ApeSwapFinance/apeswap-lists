@@ -984,6 +984,24 @@
       "tokenAddress": "0x94fcd9c18f99538c0f7c61c5500ca79f0d5c4dab"
     }
   },
+  "43113": {
+    "0x5425890298aed601595a70AB815c96711a31Bc65": {
+      "name": "Testnet USDC",
+      "symbol": "USDC",
+      "decimals": 6,
+      "source": "fixed",
+      "price": 1,
+      "tokenAddress": "0x5425890298aed601595a70AB815c96711a31Bc65"
+    },
+    "0x8972F308997a18152283a4b65e8FE026d8cB7724": {
+      "name": "Testnet ASSET",
+      "symbol": "ASSET",
+      "decimals": 18,
+      "source": "fixed",
+      "price": 0.22,
+      "tokenAddress": "0x8972F308997a18152283a4b65e8FE026d8cB7724"
+    }
+  },
   "43114": {
     "0xf8b22737cbfea137f9b2737d1dab2a8a21608cee": {
       "name": "TRADER",

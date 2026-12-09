@@ -1153,6 +1153,25 @@ const priceSources: Partial<Record<ChainId, Record<string, PriceSourceConfigs>>>
       tokenAddress: '0x152b9d0fdc40c096757f570a51e494bd4b943e50',
     },
   },
+  // TODO: remove test tokens from testnet (REAL Finance lp staking bonds). The testnet has no real prices, so they're fixed
+  [ChainId.AVAX_TESTNET]: {
+    '0x5425890298aed601595a70AB815c96711a31Bc65': {
+      name: 'Testnet USDC',
+      symbol: 'USDC',
+      decimals: 6,
+      source: PriceSource.Fixed,
+      price: 1,
+      tokenAddress: '0x5425890298aed601595a70AB815c96711a31Bc65',
+    },
+    '0x8972F308997a18152283a4b65e8FE026d8cB7724': {
+      name: 'Testnet ASSET',
+      symbol: 'ASSET',
+      decimals: 18,
+      source: PriceSource.Fixed,
+      price: 0.22, // the test pool's price on 2026-12-09
+      tokenAddress: '0x8972F308997a18152283a4b65e8FE026d8cB7724',
+    },
+  },
   [ChainId.SEI]: {
     '0xE30feDd158A2e3b13e9badaeABaFc5516e95e8C7': {
       name: 'Wrapped SEI',

@@ -1,4 +1,17 @@
 {
+  "tusdc": {
+    "symbol": "USDC",
+    "address": {
+      "43113": "0x5425890298aed601595a70AB815c96711a31Bc65"
+    },
+    "decimals": {
+      "43113": 6
+    },
+    "active": true,
+    "liquidityDex": {
+      "43113": "External"
+    }
+  },
   "xusd": {
     "symbol": "XUSD",
     "address": {

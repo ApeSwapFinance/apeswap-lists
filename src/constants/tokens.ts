@@ -20,6 +20,33 @@ const tokens: Record<string, Token> = {
     },
     active: true,
   },
+  // TODO: remove these test tokens (REAL Finance lp staking bonds on the AVAX testnet)
+  tusdc: {
+    symbol: 'USDC',
+    address: {
+      [ChainId.AVAX_TESTNET]: '0x5425890298aed601595a70AB815c96711a31Bc65',
+    },
+    decimals: {
+      [ChainId.AVAX_TESTNET]: 6,
+    },
+    liquidityDex: {
+      [ChainId.AVAX_TESTNET]: LiquidityDex.External,
+    },
+    active: true,
+  },
+  asset: {
+    symbol: 'ASSET',
+    address: {
+      [ChainId.AVAX_TESTNET]: '0x8972F308997a18152283a4b65e8FE026d8cB7724',
+    },
+    decimals: {
+      [ChainId.AVAX_TESTNET]: 18,
+    },
+    liquidityDex: {
+      [ChainId.AVAX_TESTNET]: LiquidityDex.External,
+    },
+    active: true,
+  },
   xusd: {
     symbol: 'XUSD',
     address: {

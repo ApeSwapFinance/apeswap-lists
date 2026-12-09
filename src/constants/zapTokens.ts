@@ -144,6 +144,16 @@ export const WNATIVE: Partial<Record<ChainId, Token>> = {
     },
     active: true,
   },
+  [ChainId.AVAX_TESTNET]: {
+    symbol: 'wAVAX',
+    address: {
+      [ChainId.AVAX_TESTNET]: '0xd00ae08403B9bbb9124bB305C09058E32C39A48c',
+    },
+    decimals: {
+      [ChainId.AVAX_TESTNET]: 18,
+    },
+    active: true,
+  },
   [ChainId.SOL]: {
     symbol: 'wSOL',
     address: {

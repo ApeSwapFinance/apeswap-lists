@@ -36,8 +36,57 @@ import {
 // ROBINHOOD ID: 24007
 // LAYER ONE X ID: 25000
 // SEPOLIA testnet ID: 26000
+// AVAX testnet ID: 27001
 
 const bills: BillsConfig[] = [
+  //
+  // AVAX testnet
+  //
+
+  // TEST BOND, DON'T MERGE TO MAIN. REAL Finance's test set on the AVAX testnet (Fuji), deployed 2026-12-02
+  {
+    index: 27001,
+    version: '2.3.0',
+    chainId: ChainId.AVAX_TESTNET,
+    contractAddress: {
+      [ChainId.AVAX_TESTNET]: '0x7298e80151bD757d3C8637EDf79304dd61fF8769',
+    },
+    billType: 'lpStaking',
+    billVersion: BillVersion.V2,
+    lpToken: tokens.tusdc,
+    earnToken: tokens.tusdc, // this should be just a placeholder
+    billNnftAddress: {},
+    projectLink: 'https://www.whitebridge.network',
+    twitter: 'https://x.com/aiwhitebridge',
+    initTime: { [ChainId.AVAX_TESTNET]: 1796812355 },
+    soldOut: false,
+    hide: false,
+    billArt: {
+      collection: BillArtCollection.ApeBond_Collection1,
+    },
+    tags: ['LP-STAKING'],
+    shortDescription:
+      'Real Finance is an EVM-compatible Layer 1 ecosystem built to bring real-world financial assets on-chain. It combines tokenization infrastructure with a network of banking, custody, and compliance partners to support financial products throughout their lifecycle. ',
+    fullDescription:
+      'Real Finance is an institutional on-chain capital markets ecosystem built around an EVM-compatible Layer 1 for tokenized real-world assets. Its infrastructure supports the issuance, management, distribution, and settlement of financial products, while independent counterparties handle regulated services such as banking and custody. Through its Builders Program, Real also supports issuers and teams developing new protocols and products on the network.',
+    warningCard:
+      'Your purchase is staked as an $ASSET/USDC LP, which earns a 10% Bonus Reward in $ASSET, unlocked after 3 months. Unstaking before the cliff forfeits the Bonus Reward and any unclaimed $ASSET rewards.',
+    lpStakingConfig: {
+      // lpToken0 is always $ASSET and lpToken1 the stablecoin, whatever their order in the pool
+      lpToken0: tokens.asset,
+      lpToken1: tokens.tusdc,
+      // zap data
+      lpType: 'univ3',
+      positionManager: '0xD7144710B6152526FB33699B166B5917a73f67FE',
+      pool: '0x916Bd544c2ad693A907B933Db46e40031De69Bfa',
+      adapter: '0xDA08Db160e5E0fF844CFDE5a5A89C221eA3ae50A',
+      campaignId: '0x9af97d342078fdd0b86846428df53919de5f74534659ec4e944b6d39a709aecc',
+      // rewards
+      poolRewardToken: tokens.asset,
+      bonusRewardToken: tokens.asset,
+    },
+  },
+
   //
   // SUI Mainnet
   //
