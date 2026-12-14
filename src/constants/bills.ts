@@ -5,7 +5,7 @@ import {
   BillVersion,
   ChainId,
   LaunchBondTiers,
-  // MarketingCampaign,
+  MarketingCampaign,
   MigrationVestingTerms,
 } from '../types'
 
@@ -114,6 +114,7 @@ const bills: BillsConfig[] = [
     twitter: 'https://x.com/LayerOneX',
     initTime: { [ChainId.L1X]: 1787939442 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     hide: false,
     billArt: {
       collection: BillArtCollection.ApeBond_Collection1,
@@ -176,6 +177,7 @@ const bills: BillsConfig[] = [
     twitter: 'https://x.com/mowcatmeme',
     initTime: { [ChainId.ROBINHOOD]: 1796165811 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     hide: false,
     billArt: {
       collection: BillArtCollection.ApeBond_Collection1,
@@ -203,6 +205,7 @@ const bills: BillsConfig[] = [
     twitter: 'https://x.com/mowcatmeme',
     initTime: { [ChainId.ROBINHOOD]: 1796165811 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     hide: false,
     billArt: {
       collection: BillArtCollection.ApeBond_Collection1,
@@ -1040,6 +1043,7 @@ const bills: BillsConfig[] = [
     twitter: 'https://x.com/foxsy_ai',
     initTime: { [ChainId.SOL]: 1760701437 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     billArt: {
       collection: BillArtCollection.Solana_Collection1,
     },
@@ -1264,6 +1268,7 @@ const bills: BillsConfig[] = [
     twitter: 'https://x.com/rztoio',
     initTime: { [ChainId.SOL]: 1773313938 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     billArt: {
       collection: BillArtCollection.Solana_Collection1,
     },
@@ -2349,6 +2354,7 @@ const bills: BillsConfig[] = [
     twitter: 'https://x.com/sproutlyrwa',
     initTime: { [ChainId.BASE]: 1790004111 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     hide: false,
     billArt: {
       collection: BillArtCollection.ApeBond_Collection1,
@@ -2378,6 +2384,7 @@ const bills: BillsConfig[] = [
     twitter: 'https://x.com/OuterRingMMO',
     initTime: { [ChainId.BASE]: 1789996782 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     hide: false,
     billArt: {
       collection: BillArtCollection.ApeBond_Collection1,
@@ -6165,6 +6172,7 @@ const bills: BillsConfig[] = [
     audit: 'https://paladinsec.co/projects/apebond/',
     initTime: { [ChainId.BSC]: 1796225274 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     hide: false,
     billArt: {
       collection: BillArtCollection.ApeBond_Collection1,
@@ -6197,6 +6205,7 @@ const bills: BillsConfig[] = [
     twitter: 'https://x.com/veremorg',
     initTime: { [ChainId.BSC]: 1795010199 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     hide: false,
     billArt: {
       collection: BillArtCollection.ApeBond_Collection1,
@@ -6260,6 +6269,7 @@ const bills: BillsConfig[] = [
     twitter: 'https://x.com/IBVMCHAIN',
     initTime: { [ChainId.BSC]: 1793778953 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     hide: false,
     billArt: {
       collection: BillArtCollection.ApeBond_Collection1,
@@ -22221,6 +22231,7 @@ With the lending products set to go live in February, the project is poised to a
     twitter: 'https://x.com/goldfishggbr',
     initTime: { [ChainId.MAINNET]: 1782215237 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     hide: false,
     billArt: {
       collection: BillArtCollection.ETH_Collection1,
@@ -22253,6 +22264,7 @@ With the lending products set to go live in February, the project is poised to a
     twitter: 'https://x.com/SaitoOfficial',
     initTime: { [ChainId.MAINNET]: 1788767208 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     hide: false,
     billArt: {
       collection: BillArtCollection.ETH_Collection1,
@@ -22321,6 +22333,7 @@ With the lending products set to go live in February, the project is poised to a
     twitter: 'https://x.com/SaitoOfficial',
     initTime: { [ChainId.MAINNET]: 1796046540 },
     soldOut: false,
+    marketingCampaign: MarketingCampaign.Christmas2025,
     hide: false,
     billArt: {
       collection: BillArtCollection.ETH_Collection1,
