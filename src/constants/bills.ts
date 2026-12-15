@@ -1043,7 +1043,6 @@ const bills: BillsConfig[] = [
     twitter: 'https://x.com/foxsy_ai',
     initTime: { [ChainId.SOL]: 1760701437 },
     soldOut: false,
-    marketingCampaign: MarketingCampaign.Christmas2025,
     billArt: {
       collection: BillArtCollection.Solana_Collection1,
     },
@@ -1268,7 +1267,6 @@ const bills: BillsConfig[] = [
     twitter: 'https://x.com/rztoio',
     initTime: { [ChainId.SOL]: 1773313938 },
     soldOut: false,
-    marketingCampaign: MarketingCampaign.Christmas2025,
     billArt: {
       collection: BillArtCollection.Solana_Collection1,
     },
