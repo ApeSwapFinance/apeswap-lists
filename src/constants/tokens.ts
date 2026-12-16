@@ -1,6 +1,19 @@
 import { ChainId, IchiSupportedDex, LiquidityDex, Token, Wrappers } from '../types'
 
 const tokens: Record<string, Token> = {
+  asset: {
+    symbol: 'ASSET',
+    address: {
+      [ChainId.AVAX]: '0xEe0064A1FeCef1afa02371b711b2076409D17415',
+    },
+    decimals: {
+      [ChainId.AVAX]: 18,
+    },
+    liquidityDex: {
+      [ChainId.AVAX]: LiquidityDex.External,
+    },
+    active: true,
+  },
   // BANANA should always be first token for GNANA calculation
   banana: {
     symbol: 'BANANA',
