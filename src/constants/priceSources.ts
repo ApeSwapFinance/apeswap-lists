@@ -1112,6 +1112,14 @@ const priceSources: Partial<Record<ChainId, Record<string, PriceSourceConfigs>>>
     },
   },
   [ChainId.AVAX]: {
+    '0xee0064a1fecef1afa02371b711b2076409d17415': {
+      name: 'REAL',
+      symbol: 'ASSET',
+      decimals: 18,
+      source: PriceSource.Dexscreener,
+      type: 'token',
+      tokenAddress: '0xee0064a1fecef1afa02371b711b2076409d17415',
+    },
     '0xf8b22737cbfea137f9b2737d1dab2a8a21608cee': {
       name: 'TRADER',
       symbol: 'TRADER',

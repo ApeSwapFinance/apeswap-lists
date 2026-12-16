@@ -38,12 +38,15 @@ const tokens: Record<string, Token> = {
     symbol: 'ASSET',
     address: {
       [ChainId.AVAX_TESTNET]: '0x8972F308997a18152283a4b65e8FE026d8cB7724',
+      [ChainId.AVAX]: '0xEe0064A1FeCef1afa02371b711b2076409D17415',
     },
     decimals: {
       [ChainId.AVAX_TESTNET]: 18,
+      [ChainId.AVAX]: 18,
     },
     liquidityDex: {
       [ChainId.AVAX_TESTNET]: LiquidityDex.External,
+      [ChainId.AVAX]: LiquidityDex.External,
     },
     active: true,
   },

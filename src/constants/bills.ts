@@ -29,7 +29,7 @@ import {
 // Katana Largest ID: 17000
 // SOL Largest ID: 18025
 // UNICHAIN Largest ID: 19001
-// AVAX Largest ID: 20001
+// AVAX Largest ID: 20002
 // HYPEREVM Largest ID: 21002
 // APTOS Largest ID: 22000
 // SUI Largest ID: 23000
@@ -506,6 +506,49 @@ const bills: BillsConfig[] = [
   //
   // Avax
   //
+  // REAL Finance LP staking, launch 2026-12-17 15:00 UTC
+  {
+    index: 20002,
+    version: '2.3.0',
+    chainId: ChainId.AVAX,
+    contractAddress: {
+      [ChainId.AVAX]: '0x7954b91BDAFfBf8A3b73c2E9b3a065C352DA7Ad5',
+    },
+    billType: 'lpStaking',
+    billVersion: BillVersion.V2,
+    lpToken: tokens.usdc,
+    earnToken: tokens.usdc, // this should be just a placeholder
+    billNnftAddress: {},
+    projectLink: 'https://www.real.finance',
+    twitter: 'https://x.com/RealFinOfficial',
+    initTime: { [ChainId.AVAX]: 1797519600 },
+    soldOut: false,
+    hide: false,
+    billArt: {
+      collection: BillArtCollection.ApeBond_Collection1,
+    },
+    tags: ['LP-STAKING'],
+    shortDescription:
+      'Real Finance is an EVM-compatible Layer 1 ecosystem built to bring real-world financial assets on-chain. It combines tokenization infrastructure with a network of banking, custody, and compliance partners to support financial products throughout their lifecycle. ',
+    fullDescription:
+      'Real Finance is an institutional on-chain capital markets ecosystem built around an EVM-compatible Layer 1 for tokenized real-world assets. Its infrastructure supports the issuance, management, distribution, and settlement of financial products, while independent counterparties handle regulated services such as banking and custody. Through its Builders Program, Real also supports issuers and teams developing new protocols and products on the network.',
+    warningCard:
+      'Your purchase is staked as an $ASSET/USDC LP, which earns a 10% Bonus Reward in $ASSET, unlocked after 3 months. Unstaking before the cliff forfeits the Bonus Reward and any unclaimed $ASSET rewards.',
+    lpStakingConfig: {
+      // lpToken0 is always $ASSET and lpToken1 the stablecoin, whatever their order in the pool
+      lpToken0: tokens.asset,
+      lpToken1: tokens.usdc,
+      // zap data
+      lpType: 'univ3',
+      positionManager: '0x655C406EBFa14EE2006250925e54ec43AD184f8B',
+      pool: '0x9A66A08b34c62d5b32Eb96Ca5FF47A741503783c',
+      adapter: '0x961D1a3e05238dBC29129bd85103FF5695043549',
+      campaignId: '0x71a3e7b7af16954bf12c6327955d9c03e76a63190b16ad2625a697d5b0ddd0c4',
+      // rewards
+      poolRewardToken: tokens.asset,
+      bonusRewardToken: tokens.asset,
+    },
+  },
   {
     index: 20001,
     version: '2.1.0',
