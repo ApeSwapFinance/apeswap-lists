@@ -70,7 +70,7 @@ const bills: BillsConfig[] = [
     fullDescription:
       'Real Finance is an institutional on-chain capital markets ecosystem built around an EVM-compatible Layer 1 for tokenized real-world assets. Its infrastructure supports the issuance, management, distribution, and settlement of financial products, while independent counterparties handle regulated services such as banking and custody. Through its Builders Program, Real also supports issuers and teams developing new protocols and products on the network.',
     warningCard:
-      'Your purchase is staked as an $ASSET/USDC LP, which earns a 10% Bonus Reward in $ASSET, unlocked after 3 months. Unstaking before the cliff forfeits the Bonus Reward and any unclaimed $ASSET rewards.',
+      'Your purchase is staked as an $ASSET/USDC LP, which earns a 10% Bonus Reward in $ASSET, unlocked after 3 months. Unstaking before the cliff forfeits the Bonus Reward and any unclaimed $ASSET rewards. Rebalancing before the cliff can reduce the Bonus Reward. A Bonus Reward below 1 $ASSET is not given.',
     lpStakingConfig: {
       // lpToken0 is always $ASSET and lpToken1 the stablecoin, whatever their order in the pool
       lpToken0: tokens.asset,
@@ -533,7 +533,7 @@ const bills: BillsConfig[] = [
     fullDescription:
       'Real Finance is an institutional on-chain capital markets ecosystem built around an EVM-compatible Layer 1 for tokenized real-world assets. Its infrastructure supports the issuance, management, distribution, and settlement of financial products, while independent counterparties handle regulated services such as banking and custody. Through its Builders Program, Real also supports issuers and teams developing new protocols and products on the network.',
     warningCard:
-      'Your purchase is staked as an $ASSET/USDC LP, which earns a 10% Bonus Reward in $ASSET, unlocked after 3 months. Unstaking before the cliff forfeits the Bonus Reward and any unclaimed $ASSET rewards.',
+      'Your purchase is staked as an $ASSET/USDC LP, which earns a 10% Bonus Reward in $ASSET, unlocked after 3 months. Unstaking before the cliff forfeits the Bonus Reward and any unclaimed $ASSET rewards. Rebalancing before the cliff can reduce the Bonus Reward. A Bonus Reward below 1 $ASSET is not given.',
     lpStakingConfig: {
       // lpToken0 is always $ASSET and lpToken1 the stablecoin, whatever their order in the pool
       lpToken0: tokens.asset,
