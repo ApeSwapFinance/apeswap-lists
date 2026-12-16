@@ -6435,5 +6435,18 @@
     "liquidityDex": {
       "8453": "External"
     }
+  },
+  "asset": {
+    "symbol": "ASSET",
+    "address": {
+      "43114": "0xEe0064A1FeCef1afa02371b711b2076409D17415"
+    },
+    "decimals": {
+      "43114": 18
+    },
+    "active": true,
+    "liquidityDex": {
+      "43114": "External"
+    }
   }
 }

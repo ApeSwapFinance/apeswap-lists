@@ -224,7 +224,7 @@ const buildTokensSimplified = () => {
   })
 
   // Always include these tokens regardless of bond usage
-  const alwaysIncludeTokenKeys = ['goo']
+  const alwaysIncludeTokenKeys = ['goo', 'asset']
 
   alwaysIncludeTokenKeys.forEach((tokenKey) => {
     const token = tokens[tokenKey]
