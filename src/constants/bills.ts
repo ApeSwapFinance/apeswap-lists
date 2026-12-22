@@ -481,7 +481,7 @@ const bills: BillsConfig[] = [
     billArt: {
       collection: BillArtCollection.ApeBond_Collection1,
     },
-    tags: ['LP-STAKING'],
+    tags: ['LP-STAKING', 'RWA', 'Blockchains'],
     shortDescription:
       'Real Finance is an EVM-compatible Layer 1 ecosystem built to bring real-world financial assets on-chain. It combines tokenization infrastructure with a network of banking, custody, and compliance partners to support financial products throughout their lifecycle. ',
     fullDescription:
